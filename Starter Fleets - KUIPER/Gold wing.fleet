@@ -2,6 +2,646 @@
 <Fleet xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Name>Gold Wing</Name>
   <Version>3</Version>
+  <TotalPoints>2990</TotalPoints>
+  <FactionKey>KUIPER/kuiper</FactionKey>
+  <Description>Difficulty: &lt;color=green&gt;EASY&lt;/color&gt;
+
+Gold Wing "Heaven Sent" consists of a 50mm/Beam Kasr and a trio of Kyves, two dedicated to point defense and one an anti-jamming boat. Gold Wing's goal in an engagement is to take an area and refuse to let it go. Using the ruggedness of the Kasr and the support network of the Kyves. Following a recent refit, Last to Fall now mounts a constellation of cubesats in a mass launcher for use against missle threats, either in an array of jamming loadouts for soft kill, or loaded with 40mm to suppliment the already strong PD net of the fleet.
+  </Description>
+  <SortOverrideOrder>3</SortOverrideOrder>
+  <ModDependencies>
+    <unsignedLong>3649434947</unsignedLong>
+  </ModDependencies>
+  <Ships>
+    <Ship>
+      <Key>39ccf429-6c79-4c20-8609-9dfcea5d8c76</Key>
+      <Name>Last To Fall</Name>
+      <Cost>2331</Cost>
+      <Callsign />
+      <Number>562</Number>
+      <SymbolOption>0</SymbolOption>
+      <HullType>KUIPER/Kasr Class Heavy Cruiser</HullType>
+      <SocketMap>
+        <HullSocket>
+          <Key>sp_1</Key>
+          <ComponentName>KUIPER/Type X40S Particle Lance</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c4_1</Key>
+          <ComponentName>KUIPER/Type X20C 'Magnum' Coilgun</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c4_3</Key>
+          <ComponentName>KUIPER/Type X20C 'Magnum' Coilgun</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c4_4</Key>
+          <ComponentName>KUIPER/Type X20C 'Magnum' Coilgun</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c4_2</Key>
+          <ComponentName>KUIPER/Cubesat Mass Launcher</ComponentName>
+          <ComponentData p2:type="CraftHangarData" xmlns:p2="http://www.w3.org/2001/XMLSchema-instance">
+            <StoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+              <SavedStoredCraft>
+                <CraftTemplateKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</CraftTemplateKey>
+              </SavedStoredCraft>
+            </StoredCraft>
+          </ComponentData>
+        </HullSocket>
+        <HullSocket>
+          <Key>c3_1</Key>
+          <ComponentName>KUIPER/Type 20B 'Magnum' Coilgun</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c3_2</Key>
+          <ComponentName>KUIPER/Type 20B 'Magnum' Coilgun</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c3_3</Key>
+          <ComponentName>KUIPER/Type 20B 'Magnum' Coilgun</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c1_1</Key>
+          <ComponentName>KUIPER/Type 15 'Goalkeeper' Point Defense Turret</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c1_2</Key>
+          <ComponentName>KUIPER/Type 15 'Goalkeeper' Point Defense Turret</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c1_3</Key>
+          <ComponentName>KUIPER/Type 15 'Goalkeeper' Point Defense Turret</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c1_4</Key>
+          <ComponentName>KUIPER/Type 15 'Goalkeeper' Point Defense Turret</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>lm_1</Key>
+          <ComponentName>KUIPER/Model 65 Reinforced Fusion Torch</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mm_1</Key>
+          <ComponentName>KUIPER/Model 70 MK68 Capital Reactor</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mm_2</Key>
+          <ComponentName>KUIPER/Model 70 MK68 Capital Reactor</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mm_3</Key>
+          <ComponentName>KUIPER/Large Redundant Charging Pathways</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mm_4</Key>
+          <ComponentName>KUIPER/Large Redundant Charging Pathways</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sm_1</Key>
+          <ComponentName>KUIPER/Redundant Charging Pathways</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sm_2</Key>
+          <ComponentName>Stock/Focused Particle Accelerator</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sm_3</Key>
+          <ComponentName>KUIPER/Small Redundant Charging Pathways</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sm_4</Key>
+          <ComponentName>KUIPER/Small Redundant Charging Pathways</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sm_5</Key>
+          <ComponentName>KUIPER/Model 76 MK6 Micro Reactor</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sm_6</Key>
+          <ComponentName>Stock/Focused Particle Accelerator</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>lc_1</Key>
+          <ComponentName>Stock/Citadel CIC</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>lc_2</Key>
+          <ComponentName>Stock/Reinforced Magazine</ComponentName>
+          <ComponentData p2:type="BulkMagazineData" xmlns:p2="http://www.w3.org/2001/XMLSchema-instance">
+            <Load>
+              <MagSaveData>
+                <MagazineKey>cVuWExoefEOR3a9RERZrOg</MagazineKey>
+                <MunitionKey>KUIPER/15mm Coilgun slug</MunitionKey>
+                <Quantity>16000</Quantity>
+              </MagSaveData>
+              <MagSaveData>
+                <MagazineKey>y-ahtlIeXUqiDBZInVANpw</MagazineKey>
+                <MunitionKey>KUIPER/50mm Coilgun Slug</MunitionKey>
+                <Quantity>1900</Quantity>
+              </MagSaveData>
+              <MagSaveData>
+                <MagazineKey>PwcEBvNS7E2mKT_ZnWjWAA</MagazineKey>
+                <MunitionKey>KUIPER/50mm Fragmentation Slug</MunitionKey>
+                <Quantity>900</Quantity>
+              </MagSaveData>
+              <MagSaveData>
+                <MagazineKey>m-niEu2GEUObPF6s5AYb2g</MagazineKey>
+                <MunitionKey>KUIPER/50mm HE-RPF Coilgun Shell</MunitionKey>
+                <Quantity>800</Quantity>
+              </MagSaveData>
+              <MagSaveData>
+                <MagazineKey>unnm-87mtUev0CQKCLFeFA</MagazineKey>
+                <MunitionKey>KUIPER/40mm HE-RPF Shell</MunitionKey>
+                <Quantity>900</Quantity>
+              </MagSaveData>
+            </Load>
+          </ComponentData>
+        </HullSocket>
+        <HullSocket>
+          <Key>lc_3</Key>
+          <ComponentName>Stock/Plant Control Center</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>lc_4</Key>
+          <ComponentName>KUIPER/Model CW80 MK5 Radar Suite Integrator</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>lc_5</Key>
+          <ComponentName>KUIPER/Model C79C Augmented DC Locker</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>lc_6</Key>
+          <ComponentName>KUIPER/Model C79C Augmented DC Locker</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mc_1</Key>
+          <ComponentName>KUIPER/Model C72B Reinforced HDC Locker</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mc_2</Key>
+          <ComponentName>Stock/Damage Control Central</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mc_3</Key>
+          <ComponentName>KUIPER/Model C72B Reinforced HDC Locker</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mc_4</Key>
+          <ComponentName>KUIPER/Model C72B Reinforced HDC Locker</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mc_5</Key>
+          <ComponentName>KUIPER/Model C78B CNC Shop</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mc_6</Key>
+          <ComponentName>KUIPER/Model C70B HDC Locker</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>RM_1</Key>
+          <ComponentName>KUIPER/Model C84 Integrated Fire Control Processor</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>RM_2</Key>
+          <ComponentName>KUIPER/Model C81 Range Extender</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>RM_3</Key>
+          <ComponentName>KUIPER/Model C89 Pulsed Search Generator</ComponentName>
+        </HullSocket>
+      </SocketMap>
+      <WeaponGroups>
+        <WepGroup Name="Secondaries">
+          <MemberKeys>
+            <string>c3_1</string>
+            <string>c3_3</string>
+            <string>c3_2</string>
+          </MemberKeys>
+        </WepGroup>
+        <WepGroup Name="Lower Main Battery">
+          <MemberKeys>
+            <string>c4_4</string>
+            <string>c4_3</string>
+          </MemberKeys>
+        </WepGroup>
+        <WepGroup Name="Upper Main Battery">
+          <MemberKeys>
+            <string>c4_1</string>
+          </MemberKeys>
+        </WepGroup>
+      </WeaponGroups>
+      <TemplateMissileTypes />
+      <TemplateSpacecraftTypes />
+    </Ship>
+    <Ship>
+      <Key>684705b1-865f-4169-9325-1948d29e0354</Key>
+      <Name>Bluff</Name>
+      <Cost>222</Cost>
+      <Callsign>-P1</Callsign>
+      <Number>195</Number>
+      <SymbolOption>0</SymbolOption>
+      <HullType>KUIPER/Kyve Class Corvette</HullType>
+      <SocketMap>
+        <HullSocket>
+          <Key>c2_1</Key>
+          <ComponentName>KUIPER/Type 15 'Goalkeeper' Point Defense Turret</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c2_2</Key>
+          <ComponentName>KUIPER/Type 5B 'Backstop' Flak Turret</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c2_3</Key>
+          <ComponentName>KUIPER/Type 5B 'Backstop' Flak Turret</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c2_4</Key>
+          <ComponentName>KUIPER/Type 15 'Goalkeeper' Point Defense Turret</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mm_1</Key>
+          <ComponentName>KUIPER/Model 50 Fusion Torch</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sm_1</Key>
+          <ComponentName>KUIPER/Model 76 MK6 Micro Reactor</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>lc_1</Key>
+          <ComponentName>Stock/Basic CIC</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>lc_2</Key>
+          <ComponentName>Stock/Reinforced Magazine</ComponentName>
+          <ComponentData p2:type="BulkMagazineData" xmlns:p2="http://www.w3.org/2001/XMLSchema-instance">
+            <Load>
+              <MagSaveData>
+                <MagazineKey>g-NmdProaUq26LI5UYTL8A</MagazineKey>
+                <MunitionKey>KUIPER/40mm HE-RPF Shell</MunitionKey>
+                <Quantity>675</Quantity>
+              </MagSaveData>
+              <MagSaveData>
+                <MagazineKey>mNlkOZZrlkioYiLciCCOCw</MagazineKey>
+                <MunitionKey>KUIPER/15mm Coilgun slug</MunitionKey>
+                <Quantity>6000</Quantity>
+              </MagSaveData>
+            </Load>
+          </ComponentData>
+        </HullSocket>
+        <HullSocket>
+          <Key>sc_1</Key>
+          <ComponentName>KUIPER/Model C70 HDC Locker</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sc_4</Key>
+          <ComponentName>KUIPER/Model CW80 MK5 Radar Suite Integrator</ComponentName>
+        </HullSocket>
+      </SocketMap>
+      <WeaponGroups />
+      <InitialFormation>
+        <GuideKey>39ccf429-6c79-4c20-8609-9dfcea5d8c76</GuideKey>
+        <RelativePosition>
+          <x>-23.81054</x>
+          <y>0</y>
+          <z>-21.3394775</z>
+        </RelativePosition>
+      </InitialFormation>
+      <TemplateMissileTypes />
+      <TemplateSpacecraftTypes />
+    </Ship>
+    <Ship>
+      <Key>ff41c212-51ca-450e-9fa6-f43a8007be8c</Key>
+      <Name>Double</Name>
+      <Cost>222</Cost>
+      <Callsign>-P2</Callsign>
+      <Number>1475</Number>
+      <SymbolOption>0</SymbolOption>
+      <HullType>KUIPER/Kyve Class Corvette</HullType>
+      <SocketMap>
+        <HullSocket>
+          <Key>c2_1</Key>
+          <ComponentName>KUIPER/Type 15 'Goalkeeper' Point Defense Turret</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c2_2</Key>
+          <ComponentName>KUIPER/Type 5B 'Backstop' Flak Turret</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c2_3</Key>
+          <ComponentName>KUIPER/Type 5B 'Backstop' Flak Turret</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c2_4</Key>
+          <ComponentName>KUIPER/Type 15 'Goalkeeper' Point Defense Turret</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mm_1</Key>
+          <ComponentName>KUIPER/Model 50 Fusion Torch</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sm_1</Key>
+          <ComponentName>KUIPER/Model 76 MK6 Micro Reactor</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>lc_1</Key>
+          <ComponentName>Stock/Basic CIC</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>lc_2</Key>
+          <ComponentName>Stock/Reinforced Magazine</ComponentName>
+          <ComponentData p2:type="BulkMagazineData" xmlns:p2="http://www.w3.org/2001/XMLSchema-instance">
+            <Load>
+              <MagSaveData>
+                <MagazineKey>g-NmdProaUq26LI5UYTL8A</MagazineKey>
+                <MunitionKey>KUIPER/40mm HE-RPF Shell</MunitionKey>
+                <Quantity>675</Quantity>
+              </MagSaveData>
+              <MagSaveData>
+                <MagazineKey>mNlkOZZrlkioYiLciCCOCw</MagazineKey>
+                <MunitionKey>KUIPER/15mm Coilgun slug</MunitionKey>
+                <Quantity>6000</Quantity>
+              </MagSaveData>
+            </Load>
+          </ComponentData>
+        </HullSocket>
+        <HullSocket>
+          <Key>sc_1</Key>
+          <ComponentName>KUIPER/Model C70 HDC Locker</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sc_4</Key>
+          <ComponentName>KUIPER/Model CW80 MK5 Radar Suite Integrator</ComponentName>
+        </HullSocket>
+      </SocketMap>
+      <WeaponGroups />
+      <InitialFormation>
+        <GuideKey>39ccf429-6c79-4c20-8609-9dfcea5d8c76</GuideKey>
+        <RelativePosition>
+          <x>22.7876015</x>
+          <y>0</y>
+          <z>-22.4708347</z>
+        </RelativePosition>
+      </InitialFormation>
+      <TemplateMissileTypes />
+      <TemplateSpacecraftTypes />
+    </Ship>
+    <Ship>
+      <Key>2dce2106-9a9e-40dd-a458-3c50f2d67eef</Key>
+      <Name>Flash</Name>
+      <Cost>215</Cost>
+      <Callsign>-I</Callsign>
+      <Number>1017</Number>
+      <SymbolOption>0</SymbolOption>
+      <HullType>KUIPER/Kyve Class Corvette</HullType>
+      <SocketMap>
+        <HullSocket>
+          <Key>c2_1</Key>
+          <ComponentName>Stock/E57 'Floodlight' Illuminator</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c2_2</Key>
+          <ComponentName>Stock/E57 'Floodlight' Illuminator</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c2_3</Key>
+          <ComponentName>Stock/E57 'Floodlight' Illuminator</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>c2_4</Key>
+          <ComponentName>Stock/E57 'Floodlight' Illuminator</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>mm_1</Key>
+          <ComponentName>KUIPER/Model 50 Fusion Torch</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sm_1</Key>
+          <ComponentName>KUIPER/Model 76 MK6 Micro Reactor</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sm_3</Key>
+          <ComponentName>Stock/Small Reactor Booster</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>lc_1</Key>
+          <ComponentName>Stock/Basic CIC</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>lc_2</Key>
+          <ComponentName>Stock/Reinforced Magazine</ComponentName>
+          <ComponentData p2:type="BulkMagazineData" xmlns:p2="http://www.w3.org/2001/XMLSchema-instance">
+            <Load />
+          </ComponentData>
+        </HullSocket>
+        <HullSocket>
+          <Key>sc_1</Key>
+          <ComponentName>KUIPER/Model C70 HDC Locker</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sc_2</Key>
+          <ComponentName>KUIPER/Model C71 Fast DC Locker</ComponentName>
+        </HullSocket>
+        <HullSocket>
+          <Key>sc_4</Key>
+          <ComponentName>Stock/Plant Control Center</ComponentName>
+        </HullSocket>
+      </SocketMap>
+      <WeaponGroups>
+        <WepGroup Name="1">
+          <MemberKeys>
+            <string>c2_1</string>
+          </MemberKeys>
+        </WepGroup>
+        <WepGroup Name="2">
+          <MemberKeys>
+            <string>c2_2</string>
+          </MemberKeys>
+        </WepGroup>
+        <WepGroup Name="3">
+          <MemberKeys>
+            <string>c2_3</string>
+          </MemberKeys>
+        </WepGroup>
+        <WepGroup Name="4">
+          <MemberKeys>
+            <string>c2_4</string>
+          </MemberKeys>
+        </WepGroup>
+      </WeaponGroups>
+      <InitialFormation>
+        <GuideKey>39ccf429-6c79-4c20-8609-9dfcea5d8c76</GuideKey>
+        <RelativePosition>
+          <x>0.143501282</x>
+          <y>31.3813782</y>
+          <z>32.1923523</z>
+        </RelativePosition>
+      </InitialFormation>
+      <TemplateMissileTypes />
+      <TemplateSpacecraftTypes />
+    </Ship>
+  </Ships>
+  <CraftTypes>
+    <CraftTemplate>
+      <SaveKey>$CRAFT$/iLPWx_0joUqVGJgWxi24wQ</SaveKey>
+      <Nickname>Cubesat</Nickname>
+      <LongDescription>$CRAFTSTAT_FRAMEMODEL: Cubesat
+$CRAFTSTAT_FRAMECLASS: $CRAFTFRAMECLASS_UTILITY_DRONE|Utility Drone|
+$CRAFTSTAT_BASECOST: 5
+$CRAFTSTAT_STORAGESIZE: 1
+$CRAFTSTAT_PADSIZE: 3 x 3
+$CRAFTSTAT_PDTHREATSIZE: 1
+
+$CRAFTSTAT_HEALTH: 50 
+$CRAFTSTAT_SKIN: 0.5 $UNIT_MILLIMETERS
+$CRAFTSTAT_TARGETSIZE: 1 
+$CRAFTSTAT_DR: 50 %
+
+$CRAFTSTAT_RADARSIG: 100 %
+$CRAFTSTAT_WAKESIG: 100 %
+$CRAFTSTAT_MISSILESBOMBS
+$CRAFTSTAT_CMDCAPACITY: $UI_SKIRMISH_CIB_SALVO_UNLIMITED
+$CRAFTSTAT_MISSILEANGLE: 30 $UNIT_DEGREES
+$CRAFTSTAT_BOMBLEVELTIME: 0.5 $UNIT_SECONDS_MED
+
+$CRAFTSTAT_IDLESPEED: 50 $UNIT_METERSPERSEC
+$CRAFTSTAT_CRUISESPEED: 50 $UNIT_METERSPERSEC
+$CRAFTSTAT_HBRNSPEED: 50 $UNIT_METERSPERSEC
+$CRAFTSTAT_COMBATSPEED: 50 $UNIT_METERSPERSEC
+
+$CRAFTSTAT_FUELCAPACITY: 120
+$CRAFTSTAT_LOITERTIME: 08:00
+$CRAFTSTAT_CRUISERANGE: 24 $UNIT_KILOMETERS
+
+$CRAFTSTAT_THRUSTERPOWER: 250 
+$CRAFTSTAT_TURNRATE: 90 
+$CRAFTSTAT_FRAMEMASS: 25.00
+$CRAFTSTAT_LOADOUTMASS: -
+$CRAFTSTAT_TOTALMASS: 25.00
+
+&lt;b&gt;$CRAFTSTAT_COMPONENTS:&lt;/b&gt;
+$CRAFTSOCKETNAME_COUNTERMEASURES|Countermeasures|: $CRAFTCOMPNAME_STANDARD_CM_LAUNCHER|Standard CM Launcher|
+
+&lt;b&gt;$CRAFTSTAT_LOADOUTS:&lt;/b&gt;
+Com Jamming
+EO Jamming
+Act Jamming
+HardKill: 75x $AMMONAME_40MM_HE_RPF_COILGUN_SHELL|40mm HE-RPF Coilgun Shell|</LongDescription>
+      <Cost>5</Cost>
+      <FrameKey>KUIPER/CBU-40 Cubesat Utility Drone</FrameKey>
+      <TemplateKey>c7d6b388-23fd-4aa1-9518-9816c62db8c1</TemplateKey>
+      <InstalledComponents>
+        <SerializedCraftSocket>
+          <SocketKey>countermeasures</SocketKey>
+          <ComponentKey>cml-standard</ComponentKey>
+        </SerializedCraftSocket>
+      </InstalledComponents>
+      <Loadouts>
+        <CraftLoadout>
+          <LoadoutName>Com Jamming</LoadoutName>
+          <Elements>
+            <GeneralLoadoutElement p3:type="VariableSocketLoadout" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance">
+              <SocketKey>pod</SocketKey>
+              <ComponentKey>cjammer</ComponentKey>
+              <Loadout p3:type="SimpleOccupiedElement" />
+            </GeneralLoadoutElement>
+          </Elements>
+        </CraftLoadout>
+        <CraftLoadout>
+          <LoadoutName>EO Jamming</LoadoutName>
+          <Elements>
+            <GeneralLoadoutElement p3:type="VariableSocketLoadout" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance">
+              <SocketKey>pod</SocketKey>
+              <ComponentKey>eojammer</ComponentKey>
+              <Loadout p3:type="SimpleOccupiedElement" />
+            </GeneralLoadoutElement>
+          </Elements>
+        </CraftLoadout>
+        <CraftLoadout>
+          <LoadoutName>Act Jamming</LoadoutName>
+          <Elements>
+            <GeneralLoadoutElement p3:type="VariableSocketLoadout" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance">
+              <SocketKey>pod</SocketKey>
+              <ComponentKey>jammer</ComponentKey>
+              <Loadout p3:type="SimpleOccupiedElement" />
+            </GeneralLoadoutElement>
+          </Elements>
+        </CraftLoadout>
+        <CraftLoadout>
+          <LoadoutName>HardKill</LoadoutName>
+          <Elements>
+            <GeneralLoadoutElement p3:type="VariableSocketLoadout" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance">
+              <SocketKey>pod</SocketKey>
+              <ComponentKey>40mm</ComponentKey>
+              <Loadout p3:type="SimpleAmmoSelection">
+                <SocketKey>pod</SocketKey>
+                <AmmoKey>KUIPER/40mm HE-RPF Shell</AmmoKey>
+              </Loadout>
+            </GeneralLoadoutElement>
+          </Elements>
+        </CraftLoadout>
+      </Loadouts>
+      <TemplateMissileTypes />
+      <ModDependencies>
+        <unsignedLong>3649434947</unsignedLong>
+      </ModDependencies>
+    </CraftTemplate>
+  </CraftTypes>
+</Fleet><?xml version="1.0" encoding="UTF-8"?>
+<Fleet xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>Gold Wing</Name>
+  <Version>3</Version>
   <TotalPoints>3000</TotalPoints>
   <FactionKey>KUIPER/kuiper</FactionKey>
   <Description>Difficulty: &lt;color=green&gt;EASY&lt;/color&gt;
