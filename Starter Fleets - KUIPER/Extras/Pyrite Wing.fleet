@@ -15,7 +15,7 @@ Pyrite wing kills things, it kills them best at 6.5km. No sell missiles with 500
     <Ship>
       <Key>1bb0ef4e-94d6-43fc-9b1a-6241df36c0d9</Key>
       <Name>Wondrous Discovery</Name>
-      <Cost>2350</Cost>
+      <Cost>2330</Cost>
       <Callsign />
       <Number>1467</Number>
       <SymbolOption>0</SymbolOption>
@@ -216,7 +216,7 @@ Pyrite wing kills things, it kills them best at 6.5km. No sell missiles with 500
               <MagSaveData>
                 <MagazineKey>CPkLV0sFh0yjNo9Kp7CWsA</MagazineKey>
                 <MunitionKey>KUIPER/40mm HE-RPF Shell</MunitionKey>
-                <Quantity>1800</Quantity>
+                <Quantity>1050</Quantity>
               </MagSaveData>
             </Load>
           </ComponentData>
@@ -300,7 +300,7 @@ Pyrite wing kills things, it kills them best at 6.5km. No sell missiles with 500
     <Ship>
       <Key>243fee91-e71a-4383-bcf3-1e2cbdd1d38c</Key>
       <Name>Forgotten Pathway</Name>
-      <Cost>214</Cost>
+      <Cost>224</Cost>
       <Callsign />
       <Number>369</Number>
       <SymbolOption>0</SymbolOption>
@@ -363,6 +363,10 @@ Pyrite wing kills things, it kills them best at 6.5km. No sell missiles with 500
           </ComponentData>
         </HullSocket>
         <HullSocket>
+          <Key>sc_1</Key>
+          <ComponentName>KUIPER/Model C71 Fast DC Locker</ComponentName>
+        </HullSocket>
+        <HullSocket>
           <Key>sc_2</Key>
           <ComponentName>KUIPER/Model CW80 MK5 Radar Suite Integrator</ComponentName>
         </HullSocket>
@@ -386,7 +390,7 @@ Pyrite wing kills things, it kills them best at 6.5km. No sell missiles with 500
     <Ship>
       <Key>7a1b7c63-0f4f-4ee4-9a7d-1196fee29627</Key>
       <Name>Hushed Rumor</Name>
-      <Cost>214</Cost>
+      <Cost>224</Cost>
       <Callsign />
       <Number>1248</Number>
       <SymbolOption>0</SymbolOption>
@@ -447,6 +451,10 @@ Pyrite wing kills things, it kills them best at 6.5km. No sell missiles with 500
               </MagSaveData>
             </Load>
           </ComponentData>
+        </HullSocket>
+        <HullSocket>
+          <Key>sc_1</Key>
+          <ComponentName>KUIPER/Model C71 Fast DC Locker</ComponentName>
         </HullSocket>
         <HullSocket>
           <Key>sc_2</Key>
@@ -594,7 +602,6 @@ $CRAFTSTAT_TURNRATE: 90
 $CRAFTSTAT_FRAMEMASS: 25.00
 $CRAFTSTAT_LOADOUTMASS: -
 $CRAFTSTAT_TOTALMASS: 25.00
-Thrust-to-Weight: 10.00
 
 &lt;b&gt;$CRAFTSTAT_COMPONENTS:&lt;/b&gt;
 $CRAFTSOCKETNAME_COUNTERMEASURES|Countermeasures|: $CRAFTCOMPNAME_STANDARD_CM_LAUNCHER|Standard CM Launcher|
@@ -603,7 +610,7 @@ $CRAFTSOCKETNAME_COUNTERMEASURES|Countermeasures|: $CRAFTCOMPNAME_STANDARD_CM_LA
 Comm jam
 EO Jam
 Radar Jam
-Point Defense: 150x $AMMONAME_40MM_HE_RPF_COILGUN_SHELL|40mm HE-RPF Coilgun Shell|
+Point Defense: 75x $AMMONAME_40MM_HE_RPF_COILGUN_SHELL|40mm HE-RPF Coilgun Shell|
 Scout</LongDescription>
       <Cost>5</Cost>
       <FrameKey>KUIPER/CBU-40 Cubesat Utility Drone</FrameKey>
